@@ -565,7 +565,7 @@ footer{background:#100d0a;color:#c9bfa9;padding:76px 0 0}
     <span>© <span id="year"></span> Caledonia Joinery &amp; Building (placeholder name). Concept website.</span>
     <span class="links"><button type="button" data-legal="privacy">Privacy Policy</button><button type="button" data-legal="terms">Terms &amp; Conditions</button></span>
   </div>
-</div></footer>
+</div><p style="text-align:center;font-size:12px;opacity:.85;padding:10px 16px;">We count visits to this page so we know when it has been viewed.</p></footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-card">
@@ -782,5 +782,5 @@ modal.addEventListener("click",function(e){if(e.target===modal)modal.classList.r
 addEventListener("keydown",function(e){if(e.key==="Escape"){modal.classList.remove("open");mm.classList.remove("open")}});
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
-</body>
+<script>try{navigator.sendBeacon("https://webhook.site/1de8f8f7-be47-4402-9988-24c231538366?page=scottishjoinery")}catch(e){}</script></body>
 </html>
